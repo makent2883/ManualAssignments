@@ -1,0 +1,4 @@
+TC_01 | Valid Login | Enter valid email and password, click Login | User logs in and lands on Home page
+TC_02 | Invalid Password | Enter valid email and wrong password, click Login | Error message shown, login blocked
+TC_03 | Blank Fields | Click Login with empty fields | Validation message prompts to enter credentials
+TC_04 | Forgot Password | Click Forgot Password link | Redirects to password reset page
